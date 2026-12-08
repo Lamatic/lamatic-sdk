@@ -13,9 +13,10 @@ jobs:
   npm:
     if: startsWith(github.ref_name, 'ts/v')
     runs-on: ubuntu-latest
+    environment: npm
     permissions:
       contents: read
-      id-token: write # npm provenance
+      id-token: write # npm trusted publishing
     defaults:
       run:
         working-directory: typescript
@@ -25,15 +26,12 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
-          registry-url: https://registry.npmjs.org
+          node-version: 24
       - name: Tag matches package.json
         run: test "ts/v$(node -p "require('./package.json').version")" = "${GITHUB_REF_NAME}"
       - run: npm ci
       - run: npm test
-      - run: npm publish --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - run: npm publish --access public
 
   pypi:
     if: startsWith(github.ref_name, 'py/v')
