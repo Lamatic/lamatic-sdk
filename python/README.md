@@ -1,6 +1,6 @@
 # Lamatic Python SDK
 
-Python SDK for [Lamatic](https://lamatic.ai).
+Run Lamatic flows from Python with the [Lamatic Python SDK](https://lamatic.ai/docs/sdk/python). The package is available on [PyPI](https://pypi.org/project/lamatic/).
 
 **Requires Python 3.10+**
 
@@ -13,8 +13,8 @@ pip install lamatic
 ### Install from source
 
 ```bash
-git clone https://github.com/Lamatic/Lamatic-Python-SDK.git
-cd Lamatic-Python-SDK
+git clone https://github.com/Lamatic/lamatic-sdk.git
+cd lamatic-sdk/python
 pip install -e .
 ```
 

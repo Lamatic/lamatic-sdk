@@ -1,15 +1,17 @@
-# Lamatic Ai Go SDK
+# Lamatic Go SDK
 
-> [!IMPORTANT]
-> This is an **unofficial** Go SDK for the [Lamatic AI](https://lamatic.ai/) platform.
-
-The Lamatic Go SDK provides a simple way to interact with the Lamatic AI platform from your Go applications.
+Run Lamatic flows from Go. See the [Go guide](https://lamatic.ai/docs/sdk/go)
+and [package reference](https://pkg.go.dev/github.com/Lamatic/lamatic-sdk/go/pkg/lamatic).
 
 ## Installation
 
+Requires Go 1.25.4 or later.
+
 ```bash
-go get github.com/Lamatic/lamatic-sdk/go
+go get github.com/Lamatic/lamatic-sdk/go/pkg/lamatic@latest
 ```
+
+If you use the standalone SDK, replace `github.com/Lamatic/lamatic-sdk-go/pkg/lamatic` with `github.com/Lamatic/lamatic-sdk/go/pkg/lamatic` in your imports and run `go mod tidy`.
 
 ## Getting Started
 
@@ -161,7 +163,7 @@ for event := range events {
 ## Project Structure
 
 ```
-go-sdk/
+lamatic-sdk/go/
 ├── go.mod
 ├── README.md
 ├── LICENSE

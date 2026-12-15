@@ -238,7 +238,7 @@ const App: React.FC = () => {
               Docs
             </a>
             <a 
-              href="https://github.com/Lamatic/lamatic-sdk-ts" 
+              href="https://github.com/Lamatic/lamatic-sdk/tree/main/typescript"
               target="_blank" 
               rel="noopener noreferrer" 
               className="px-4 py-2 bg-gray-800 text-white rounded-md hover:bg-gray-900 transition-colors flex items-center gap-1"

@@ -12,7 +12,7 @@ requires-python = ">=3.10"
 authors = [
     { name = "Lamatic", email = "hello@lamatic.ai" },
 ]
-keywords = ["lamatic", "ai", "sdk", "graphql", "agents", "workflows", "llm"]
+keywords = ["lamatic", "ai", "sdk", "graphql", "workflows", "llm"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Developers",
@@ -40,7 +40,7 @@ dev = [
 
 [project.urls]
 Homepage = "https://lamatic.ai"
-Documentation = "https://lamatic.ai/docs"
+Documentation = "https://lamatic.ai/docs/sdk/python"
 Repository = "https://github.com/Lamatic/lamatic-sdk/tree/main/python"
 Issues = "https://github.com/Lamatic/lamatic-sdk/issues"
 

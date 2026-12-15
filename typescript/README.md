@@ -3,7 +3,7 @@
 <h1 >Lamatic SDK</h1>
 
 <h3>
-  <a href="https://lamatic.ai/docs/sdk">About</a>
+  <a href="https://github.com/Lamatic/lamatic-sdk/tree/main/typescript">Source</a>
   <span> · </span>
   <a href="https://lamatic.ai/docs/sdk">Documentation</a>
   <span> · </span>
@@ -12,7 +12,8 @@
 
 <p >
   <a href="https://www.npmjs.com/package/lamatic">Lamatic SDK</a> provides a simple way to interact with the Lamatic AI platform, allowing you to execute workflows and integrate AI capabilities into your applications.
-<p/>
+</p>
+
 ## Installation
 
 Install the Lamatic SDK using npm:
@@ -421,7 +422,13 @@ if (classificationResponse.status === "success" && classificationResponse.result
 The SDK is written in TypeScript and provides type definitions for all its functionality:
 
 ```typescript
-import { Lamatic, LamaticResponse, LamaticConfig } from "lamatic";
+import { Lamatic } from "lamatic";
+
+const lamatic = new Lamatic({
+  apiKey: process.env.LAMATIC_API_KEY,
+  projectId: process.env.LAMATIC_PROJECT_ID,
+  endpoint: process.env.LAMATIC_ENDPOINT,
+});
 
 // Custom payload type
 interface TextGenerationPayload {
@@ -495,7 +502,7 @@ To help with debugging, the SDK logs errors to the console. You can capture thes
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/Lamatic/lamatic-sdk/blob/main/typescript/LICENSE) file for details.
 
 # Support
-For help and support, visit our documentation or contact support@lamatic.ai.
+For help and support, visit the [SDK documentation](https://lamatic.ai/docs/sdk) or contact support@lamatic.ai.

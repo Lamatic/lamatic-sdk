@@ -36,26 +36,4 @@ async function flow() {
   }
 }
 
-async function agent() {
-  const agentId = "your-agent-id";
-  // sample payload
-  const payload = {
-    query: "generate a tweet for learning lamatic AI"
-  }
-  const response = await lamatic.executeAgent(agentId, payload);
-  console.log(response);
-  if (response.statusCode === 403) {
-
-    // Get the new access token
-    const accessToken = await getAccessToken();
-    // Update the access token for the Lamatic SDK
-    lamatic.updateAccessToken(accessToken);
-
-    // Execute the agent again
-    const response = await lamatic.executeAgent(agentId, payload);
-    console.log(response);
-  }
-}
-
 flow();
-agent();
