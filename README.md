@@ -4,9 +4,9 @@ Official SDKs for running [Lamatic](https://lamatic.ai) flows from your own code
 
 | Language | Install | Docs |
 |---|---|---|
-| TypeScript / JavaScript | `npm install lamatic` | [typescript/README.md](typescript/README.md) |
-| Python | `pip install lamatic` | [python/README.md](python/README.md) |
-| Go | `go get github.com/Lamatic/lamatic-sdk/go` | [go/README.md](go/README.md) |
+| TypeScript / JavaScript | `npm install lamatic` | [Guide](typescript/README.md) · [Package](https://www.npmjs.com/package/lamatic) |
+| Python | `pip install lamatic` | [Guide](python/README.md) · [Package](https://pypi.org/project/lamatic/) |
+| Go | `go get github.com/Lamatic/lamatic-sdk/go/pkg/lamatic@latest` | [Guide](go/README.md) · [Package](https://pkg.go.dev/github.com/Lamatic/lamatic-sdk/go/pkg/lamatic) |
 
 All three offer the same features with the same behaviour. [PARITY.md](PARITY.md)
 lists what each one calls things and how they behave.
@@ -30,8 +30,9 @@ Each SDK is versioned and released on its own. Push a tag from `main`:
 | Python | `py/v1.2.3` | PyPI |
 | Go | `go/v1.2.3` | the Go module proxy (the tag is the release) |
 
-Every release tag must match the version in the SDK's own `package.json` or
-`pyproject.toml`; the release workflow checks.
+The release workflow checks TypeScript tags against `typescript/package.json`
+and Python tags against `python/lamatic/__init__.py`. The Go module version
+comes from the `go/v*` tag.
 
 ## Contributing
 

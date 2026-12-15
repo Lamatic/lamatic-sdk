@@ -1,12 +1,12 @@
 # Lamatic SDK Next JS Starter
 
-This repository provides a **NextJS-based starter project** for integrating with the **Lamatic SDK**. It allows developers to authenticate, configure, and execute flows/agents using Lamatic's AI-powered automation.
+This repository provides a **NextJS-based starter project** for integrating with the **Lamatic SDK**. It allows developers to authenticate, configure, and execute flows using Lamatic's AI-powered automation.
 
 ## 🚀 Features
 - Authenticate using API Key or Access Token
 - Validate and manage authentication tokens
 - Configure Lamatic SDK with user inputs
-- Execute AI-powered flows and/or agents
+- Execute AI-powered flows
 - Handle response statuses and errors gracefully
 
 ---
@@ -16,8 +16,10 @@ This repository provides a **NextJS-based starter project** for integrating with
 First, clone this repository:
 
 ```sh
-git clone https://github.com/your-username/lamatic-sdk-ts
-cd lamatic-sdk-ts/usecases/next.js
+git clone https://github.com/Lamatic/lamatic-sdk.git
+cd lamatic-sdk/typescript
+npm ci
+cd usecases/next.js
 ```
 
 Then, install dependencies:
@@ -60,15 +62,14 @@ Before executing a flow, ensure the following configurations are set:
 
 - **Project ID** (Required)
 - **Endpoint** (Required)
-- **Flow ID** (Optional)
-- **Agent ID** (Optional)
+- **Flow ID** (Required)
 - **Authentication** (Access Token or API Key)
 
 Once configured, click **"Configure Client"** to initialize the Lamatic SDK instance.
 
 ---
 
-## 📡 Executing a Flow/Agent
+## 📡 Executing a Flow
 
 1. Input key-value pairs for your request.
 2. Click **"Submit"** to execute the selected flow.
@@ -76,22 +77,10 @@ Once configured, click **"Configure Client"** to initialize the Lamatic SDK inst
 
 ---
 
-## 🛠 Environment Variables (Optional)
-You can set environment variables in a `.env` file:
-
-```ini
-VITE_LAMATIC_PROJECT_ID=your_project_id
-VITE_LAMATIC_ENDPOINT=https://api.lamatic.ai
-VITE_LAMATIC_FLOW_ID=your_flow_id
-VITE_LAMATIC_AGENT_ID=your_agent_id
-```
-
----
-
 ## 📝 Notes
 - This project is built using **Next.js** for fast development.
 - Uses **jwt-decode** to handle token validation.
-- Desgined for **Next.js 12+** with TypeScript support.
+- Designed for **Next.js 16** with TypeScript support.
 
 ---
 
